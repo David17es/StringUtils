@@ -1,4 +1,4 @@
-# StringUtils — Assignment 2: Utility Class with Testing & Metrics
+# StringUtils — Assignment: Utility Class with Testing & Metrics
 
 A Java utility class implementing 5 string manipulation and validation methods, developed as part of a Software Engineering course assignment. The project demonstrates unit testing with JUnit 5, Mockito mocking, ECP/BVA analysis, cyclomatic complexity analysis, and CK code metrics.
 
